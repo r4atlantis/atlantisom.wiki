@@ -5,3 +5,7 @@ The following wiki contains information relative to both developers and users of
 ## Development guidelines
 
 - [Namespace](Namespace)
+
+## Design figures
+
+- [Design Figures](Design Figures)
